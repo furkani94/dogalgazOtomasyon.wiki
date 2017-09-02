@@ -37,7 +37,7 @@ Program da şimdilik kullanıcı girişi mevcut. </h3>
 [Mesajlarım Paneli Önizleme](https://drive.google.com/open?id=0B_ZmQESdFkPyNVIxdmFvZWFOSHM)
 
 <h2>Para Matik Paneli ile Fatura Ödeme</h2>
-<h3>Kullanıcı eğer bir faturayı ödemek isterse bakiyesinde yeterli sanal para varsa ödeme yapılır yoksa otomatik olarak Para Matik paneline aktarılır.Bu panelde kredi kartından para yükleme işlemi e-mail doğrulaması ile simüle edilmiştir ve para yükleme işleminin özetini e-mail ile kendine gönderebilmektedir.Ayrıca kullanıcı bu panelde tüm yükleme ve ödeme işlemlerinin dökümünü görebilmektedir. </h3>
+<h3>Kullanıcı eğer bir faturayı ödemek isterse bakiyesinde yeterli sanal para varsa ödeme yapılır yoksa otomatik olarak Para Matik paneline aktarılır.Bu panelde kredi kartından para yükleme işlemi e-mail doğrulaması ile simüle edilmiştir ve para yükleme işleminin özetini e-mail ile kendine gönderebilmektedir.Ayrıca kullanıcı bu panelde tüm yükleme ve ödeme işlemlerinin dökümünü görebilmektedir.Bu panelde düzenli ifadeler uygulanmakta ve kullanıcının hatalı bilgiler girmesi engellenmektedir. ( Örneğin Kredi kart numarası girilirken her 4 sayıdan sonra otomatik "-" işareti eklemektedir.) Ayrıca Kredi Kartı Numarası için geçerli bir numara olup olmadığını kontrol eden Lhun algoritmasını uygulamaktadır. </h3>
 
 [Para Matik Paneli Önizleme-1](https://drive.google.com/open?id=0B_ZmQESdFkPyMVcyV0VtRkd1ZG8)
 
